@@ -4,3 +4,9 @@ nyc_violation:
       type: duckdb
       path: '../data/nyc_parking_violations_my.db'
   target: dev      
+
+
+git checkout -b tests
+git add .
+git commit -m "My changes from Codespaces"
+git push -u origin tests
